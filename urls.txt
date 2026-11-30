@@ -1,5 +1,3 @@
-# One shop URL per line. Bare domains are normalized to https://.
-# The following are the example shops supplied in Internship Task 4.
 https://rupp-onlineshop.de
 https://samenfest.de
 https://schmuckshopping.de
